@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-monitoring-maintenance
-description: Maintain SigmaOS-data-monitoring (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-data-monitoring (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-data-monitoring Maintenance & Parity Skill
