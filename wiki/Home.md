@@ -1,10 +1,10 @@
 # SigmaOS-data-monitoring
 
-GitHub description is a placeholder; component scope remains unclassified
+Scaffold stub — consolidated into SigmaOS-data-reliability
 
 ## Overview
 
-`SigmaOS-data-monitoring` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-data-monitoring` — Scaffold stub — consolidated into SigmaOS-data-reliability. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
