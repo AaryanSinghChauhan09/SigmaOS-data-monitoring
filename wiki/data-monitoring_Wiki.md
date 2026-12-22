@@ -4,7 +4,7 @@ Scaffold stub — consolidated into SigmaOS-data-reliability
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-monitoring`
 - **Maturity:** Implemented
 - **Language:** rust
 
